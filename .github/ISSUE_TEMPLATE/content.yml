@@ -1,0 +1,19 @@
+name: 题库与公式勘误
+description: 反馈题目描述笔误、参考答案/解析疏漏、KaTeX 公式排版或考纲归类问题
+title: "[题库勘误] "
+labels: ["content", "triage"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: 题源年份与题号（或知识章节）
+      placeholder: 例如：2008数一（18） / 高等数学第一章 §1.3
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: 发现的问题与建议修正内容
+      description: 可附上原题截图或具体符号位置
+    validations:
+      required: true

@@ -1,0 +1,30 @@
+name: 功能建议（希望新增的功能）
+description: 希望大观园 2.0 新增哪些刷题工具、视图、统计或自定义能力
+title: "[功能建议] "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 希望新增什么功能？
+      description: 简明描述你期待的功能或使用场景
+      placeholder: 例如：希望演草板支持一键导出整份题单的 PDF 笔记合集……
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 主要使用设备
+      options:
+        - 桌面端（macOS / Windows）
+        - 平板端（iPad / Android 平板）
+        - 桌面 + 平板双端使用
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: 补充细节或期望交互方式
+      description: 如有参考做法、快捷键想法或界面期望，可在此补充
+    validations:
+      required: false

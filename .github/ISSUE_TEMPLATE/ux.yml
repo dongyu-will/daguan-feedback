@@ -1,0 +1,18 @@
+name: 体验优化（交互与视觉改进）
+description: 反馈演草延迟、布局细节、排版字号或平板触控顺手程度问题
+title: "[体验优化] "
+labels: ["ux", "triage"]
+body:
+  - type: textarea
+    id: area
+    attributes:
+      label: 哪一处操作或界面可以更顺手？
+      placeholder: 例如：平板分屏拖动分割条时，希望保留默认比例记忆……
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你期望如何调整？
+    validations:
+      required: false

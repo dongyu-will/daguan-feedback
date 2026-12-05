@@ -1,0 +1,19 @@
+name: 问题反馈（Bug Report）
+description: 遇到页面报错、按钮无响应或状态未保存等异常
+title: "[问题反馈] "
+labels: ["bug", "triage"]
+body:
+  - type: textarea
+    id: repro
+    attributes:
+      label: 问题现象与复现步骤
+      placeholder: 请描述你进行了什么操作，出现了什么异常结果
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 浏览器与设备环境
+      placeholder: 例如：macOS Safari / Chrome、iPadOS Chrome 等
+    validations:
+      required: false
